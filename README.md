@@ -1,92 +1,70 @@
-<div align="center">
-
-<img src="assets/hero.svg" width="100%" alt="Rohit Karumanchi — AI/ML & Backend Engineer — models small enough to carry, systems fast enough to disappear">
-
-<a href="https://github.com/rohitkarumanchi745?tab=followers"><img src="https://komarev.com/ghpvc/?username=rohitkarumanchi745&style=for-the-badge&color=386641&label=PROFILE+VISITS" alt="profile visits"></a>
-<a href="https://github.com/rohitkarumanchi745/rohitkarumanchi745"><img src="https://img.shields.io/badge/STATUS-RIPE-A7C957?style=for-the-badge&labelColor=344E41" alt="status: ripe"></a>
-<a href="https://github.com/microsoft/BitNet"><img src="https://img.shields.io/badge/MODELS-LOW--BIT-E9C46A?style=for-the-badge&labelColor=344E41" alt="low-bit models"></a>
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Playfair+Display&size=19&duration=3500&pause=1000&color=A7C957&center=true&vCenter=true&width=720&height=34&lines=high-performance+backends+in+Rust%2C+Python+%26+Java;AI+agents+with+LangGraph%2C+LangChain+%26+MCP+servers;BitNet-style+low-bit+LLMs+%C2%B7+fully+on-device" />
-  <img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&size=19&duration=3500&pause=1000&color=386641&center=true&vCenter=true&width=720&height=34&lines=high-performance+backends+in+Rust%2C+Python+%26+Java;AI+agents+with+LangGraph%2C+LangChain+%26+MCP+servers;BitNet-style+low-bit+LLMs+%C2%B7+fully+on-device" alt="high-performance backends · AI agents · low-bit LLMs">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" width="100%" alt="Rohit Karumanchi, software engineer: data, backend and AI. I build data platforms and AI systems that ship.">
 </picture>
 
-<img src="assets/stack.svg" width="100%" alt="Tech Stack">
+I'm a software engineer at **Neiman Marcus Group**, where I lead two teams of 18 engineers building data and AI systems: real-time Kafka pipelines, Spark and Databricks automation, and machine learning for fraud detection and forecasting, running at 99.99% availability across 100+ services. Outside work I'm building **Ken**, an agentic AI platform for enterprise data.
 
-<sub><b>LANGUAGES</b></sub>
+[rohitkarumanchi.com](https://rohitkarumanchi.com) · [Email](mailto:rkkarumanchi98@gmail.com)
 
-<a href="https://www.rust-lang.org"><img src="https://img.shields.io/badge/Rust-386641?style=for-the-badge&logo=rust&logoColor=FEFAE0" alt="Rust"></a>
-<a href="https://www.python.org"><img src="https://img.shields.io/badge/Python-344E41?style=for-the-badge&logo=python&logoColor=FEFAE0" alt="Python"></a>
-<a href="https://openjdk.org"><img src="https://img.shields.io/badge/Java-6A994E?style=for-the-badge&logo=openjdk&logoColor=FEFAE0" alt="Java"></a>
-<a href="https://www.swift.org"><img src="https://img.shields.io/badge/Swift-BC6C25?style=for-the-badge&logo=swift&logoColor=FEFAE0" alt="Swift"></a>
-<a href="https://www.typescriptlang.org"><img src="https://img.shields.io/badge/TypeScript-344E41?style=for-the-badge&logo=typescript&logoColor=FEFAE0" alt="TypeScript"></a>
+## Ken: agentic AI for enterprise data
 
-<sub><b>BACKEND &amp; MOBILE</b></sub>
+Ask questions in plain English and get verified SQL, governed answers and charts. AI agents keep watch on goals, and anything that changes data waits for a person's approval. *Your data. Your cloud. Your AI models.*
 
-<a href="https://spring.io/projects/spring-boot"><img src="https://img.shields.io/badge/Spring%20Boot-386641?style=for-the-badge&logo=springboot&logoColor=FEFAE0" alt="Spring Boot"></a>
-<a href="https://reactnative.dev"><img src="https://img.shields.io/badge/React%20Native-344E41?style=for-the-badge&logo=react&logoColor=FEFAE0" alt="React Native"></a>
-<a href="https://developer.apple.com/swift/"><img src="https://img.shields.io/badge/iOS%20%C2%B7%20Swift-BC6C25?style=for-the-badge&logo=apple&logoColor=FEFAE0" alt="iOS Swift"></a>
+- **Connects without copying:** 15 connector types, from Snowflake, Databricks, BigQuery and Postgres to Power BI and S3 through DuckDB, plus an ontology that people edit on screen.
+- **Any model:** Claude, GPT, Microsoft Foundry, Google Vertex AI or a self-hosted BitNet model.
+- **Engineering workspace:** drafts Airflow and Spark pipelines and runs jobs only after approval.
+- **Governed:** role-based access, a guard on every query, column masking and an audit trail, with 3,800+ automated tests.
 
-<sub><b>AI &amp; AGENTS</b></sub>
+[Live demo](https://studio-production-ac35.up.railway.app) · `Python` `FastAPI` `LangGraph` `React` `D3` `DuckDB` `Postgres` `Kubernetes`
 
-<a href="https://www.langchain.com/langgraph"><img src="https://img.shields.io/badge/LangGraph-386641?style=for-the-badge" alt="LangGraph"></a>
-<a href="https://www.langchain.com"><img src="https://img.shields.io/badge/LangChain-6A994E?style=for-the-badge&logo=langchain&logoColor=FEFAE0" alt="LangChain"></a>
-<a href="https://modelcontextprotocol.io"><img src="https://img.shields.io/badge/MCP%20Servers-344E41?style=for-the-badge" alt="MCP Servers"></a>
-<a href="https://github.com/Azure/PyRIT"><img src="https://img.shields.io/badge/PyRIT-BC6C25?style=for-the-badge" alt="PyRIT"></a>
-<a href="https://github.com/microsoft/BitNet"><img src="https://img.shields.io/badge/BitNet-386641?style=for-the-badge" alt="BitNet"></a>
+## Selected projects
 
-<sub><b>ON-DEVICE ML</b></sub>
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<a href="https://en.wikipedia.org/wiki/Federated_learning"><img src="https://img.shields.io/badge/Federated%20Learning-344E41?style=for-the-badge" alt="Federated Learning"></a>
-<a href="https://en.wikipedia.org/wiki/Reinforcement_learning"><img src="https://img.shields.io/badge/Reinforcement%20Learning-386641?style=for-the-badge" alt="Reinforcement Learning"></a>
-<a href="https://en.wikipedia.org/wiki/Edge_computing"><img src="https://img.shields.io/badge/Edge%20Inference-6A994E?style=for-the-badge" alt="Edge Inference"></a>
+**[Nava backend](https://github.com/rohitkarumanchi745/nava-dating-backend-main)**<br>
+A dating-app backend in Rust. One Axum binary serves REST, GraphQL and WebSocket, an in-process RL model ranks matches, and photo checks run on ONNX.<br>
+`Rust` `Axum` `GraphQL` `ONNX`
 
-<sub><b>DATA &amp; PIPELINES</b></sub>
+</td>
+<td width="50%" valign="top">
 
-<a href="https://kafka.apache.org"><img src="https://img.shields.io/badge/Apache%20Kafka-344E41?style=for-the-badge&logo=apachekafka&logoColor=FEFAE0" alt="Apache Kafka"></a>
-<a href="https://www.ray.io"><img src="https://img.shields.io/badge/Ray-386641?style=for-the-badge" alt="Ray"></a>
-<a href="https://datafusion.apache.org"><img src="https://img.shields.io/badge/DataFusion-6A994E?style=for-the-badge" alt="DataFusion"></a>
-<a href="https://en.wikipedia.org/wiki/Vector_database"><img src="https://img.shields.io/badge/Vector%20Search-BC6C25?style=for-the-badge" alt="Vector Search"></a>
-<a href="https://en.wikipedia.org/wiki/Graph_database"><img src="https://img.shields.io/badge/Graph%20DBs-344E41?style=for-the-badge" alt="Graph databases"></a>
+**[Nava for iOS](https://github.com/rohitkarumanchi745/navaswift-ui-iOS-)**<br>
+The SwiftUI client: swipe discovery, video reels and real-time chat, with on-device federated learning that shares weight updates, never raw data.<br>
+`Swift` `SwiftUI` `Federated learning`
 
-<img src="assets/work.svg" width="100%" alt="Selected Work">
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-<a href="https://github.com/rohitkarumanchi745/pyrit-redteam-harness"><img src="assets/repos/pyrit-redteam-harness.svg" alt="pyrit-redteam-harness"></a>
-<a href="https://github.com/rohitkarumanchi745/nava-dating-backend-main"><img src="assets/repos/nava-dating-backend-main.svg" alt="nava-dating-backend-main"></a>
+**[PyRIT red-team harness](https://github.com/rohitkarumanchi745/pyrit-redteam-harness)**<br>
+Red-teaming for LLMs on Microsoft's PyRIT: attack orchestration and scoring.<br>
+`Python` `PyRIT`
 
-<a href="https://github.com/rohitkarumanchi745/navaswift-ui-iOS-"><img src="assets/repos/navaswift-ui-iOS-.svg" alt="navaswift-ui-iOS-"></a>
-<a href="https://github.com/rohitkarumanchi745/rohit-portfolio"><img src="assets/repos/rohit-portfolio.svg" alt="rohit-portfolio"></a>
+</td>
+<td width="50%" valign="top">
 
-<img src="assets/numbers.svg" width="100%" alt="By the Numbers">
+**[Portfolio site](https://github.com/rohitkarumanchi745/rohit-portfolio)**<br>
+[rohitkarumanchi.com](https://rohitkarumanchi.com), a 3D portfolio with an AI assistant, built with Next.js and Three.js.<br>
+`TypeScript` `Next.js` `Three.js`
 
-<a href="https://github.com/rohitkarumanchi745"><img src="assets/stats.svg" alt="By the numbers"></a>
-<a href="https://github.com/rohitkarumanchi745"><img src="https://streak-stats.demolab.com?user=rohitkarumanchi745&hide_border=true&background=344E41&ring=A7C957&fire=E9C46A&currStreakLabel=A7C957&currStreakNum=FEFAE0&sideLabels=A7C957&sideNums=FEFAE0&dates=E9C46A&stroke=6A994E" height="165" alt="Contribution streak"></a>
+</td>
+</tr>
+</table>
 
+## Tech
 
-<a href="https://github.com/rohitkarumanchi745"><img src="https://github-readme-activity-graph.vercel.app/graph?username=rohitkarumanchi745&bg_color=344E41&color=FEFAE0&line=A7C957&point=E9C46A&area=true&area_color=6A994E&hide_border=true" width="100%" alt="Contribution activity"></a>
+- **Data:** Kafka · Spark · Databricks · Airflow · Snowflake · dbt · DuckDB
+- **Backend:** Python · Rust · Java · TypeScript · FastAPI · Spring Boot · GraphQL
+- **AI:** LangGraph · LangChain · MCP · PyTorch · RAG · BitNet
+- **Cloud:** AWS · Azure · Kubernetes · Docker · Terraform
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rohitkarumanchi745/rohitkarumanchi745/output/snake-dark.svg">
-  <img src="https://raw.githubusercontent.com/rohitkarumanchi745/rohitkarumanchi745/output/snake-light.svg" width="100%" alt="contribution snake eating this year's commits">
-</picture>
+## Currently exploring
 
-<img src="assets/progress.svg" width="100%" alt="In Progress">
+- 1–2-bit LLMs (BitNet-style) small enough for fully offline, on-device inference.
+- Federated and reinforcement learning that improves on the device without centralizing data.
 
-</div>
-
-- **1–2-bit LLM prototypes** — pushing BitNet-style quantization toward fully offline, on-device inference; how far can a model shrink before it stops earning its keep?
-- **Edge-side learning** — federated and reinforcement learning that improve on the device, without ever centralizing the data.
-
-<div align="center">
-
-<sub><i>status: checked daily; still firm.</i></sub>
-
-<img src="assets/hello.svg" width="100%" alt="Say Hello">
-
-<a href="mailto:rkkarumanchi98@gmail.com"><img src="https://img.shields.io/badge/Email-BC6C25?style=for-the-badge&logo=gmail&logoColor=FEFAE0" alt="Email"></a>
-<a href="https://rohitkarumanchi.com"><img src="https://img.shields.io/badge/Portfolio-6A994E?style=for-the-badge&logo=googlechrome&logoColor=FEFAE0" alt="Portfolio"></a>
-<a href="https://github.com/rohitkarumanchi745"><img src="https://img.shields.io/badge/GitHub-386641?style=for-the-badge&logo=github&logoColor=FEFAE0" alt="GitHub"></a>
-
-<img src="assets/footer.svg" width="100%" alt="grown slowly · shipped ripe · no cloud added">
-
-</div>
+<p align="center"><sub><i>grown slowly · shipped ripe</i></sub></p>
