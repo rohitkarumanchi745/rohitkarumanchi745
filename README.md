@@ -16,6 +16,8 @@ Investigating whether preference optimization can teach language models to corre
 
 For [Ken](https://studio-production-ac35.up.railway.app/), I built a training pipeline for BitNet LoRA adapters. It turns verified tool calls into examples for supervised fine-tuning (SFT) and human SQL corrections into preference pairs for direct preference optimization (DPO). The trainer skips conflicting preferences and checks candidate adapters against the base model for task performance and safety.
 
+I integrated [Microsoft Agent Lightning](https://github.com/microsoft/agent-lightning) so Ken can export agent rollouts for training and evaluation. When a user rates an answer later, Ken updates the reward on the original rollout.
+
 ### When the wrong SQL gets the right answer
 
 This experiment compares 13 SQL queries across 729 synthetic databases. On the first database, four incorrect queries returned the right answer, producing **28 invalid preference pairs out of 42**. Swapping the buyers on two orders exposed all four errors.
