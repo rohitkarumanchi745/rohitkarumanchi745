@@ -1,70 +1,27 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" width="100%" alt="Rohit Karumanchi, software engineer: data, backend and AI. I build data platforms and AI systems that ship.">
-</picture>
+# Rohit Karumanchi
 
-I'm a software engineer at **Neiman Marcus Group**, where I lead two teams of 18 engineers building data and AI systems: real-time Kafka pipelines, Spark and Databricks automation, and machine learning for fraud detection and forecasting, running at 99.99% availability across 100+ services. Outside work I'm building **Ken**, an agentic AI platform for enterprise data.
+I work on **LLM post-training for tool use**. My focus is reward design, preference learning, and evaluation for text-to-SQL agents. I’m especially interested in how to distinguish a good tool call from a lucky one.
 
-[rohitkarumanchi.com](https://rohitkarumanchi.com) · [Email](mailto:rkkarumanchi98@gmail.com)
+[Website](https://rohitkarumanchi.com) · [Email](mailto:rkkarumanchi98@gmail.com)
 
-## Ken: agentic AI for enterprise data
+## Selected work
 
-Ask questions in plain English and get verified SQL, governed answers and charts. AI agents keep watch on goals, and anything that changes data waits for a person's approval. *Your data. Your cloud. Your AI models.*
+### Fine-tuning BitNet for text-to-SQL
 
-- **Connects without copying:** 15 connector types, from Snowflake, Databricks, BigQuery and Postgres to Power BI and S3 through DuckDB, plus an ontology that people edit on screen.
-- **Any model:** Claude, GPT, Microsoft Foundry, Google Vertex AI or a self-hosted BitNet model.
-- **Engineering workspace:** drafts Airflow and Spark pipelines and runs jobs only after approval.
-- **Governed:** role-based access, a guard on every query, column masking and an audit trail, with 3,800+ automated tests.
+For [Ken](https://studio-production-ac35.up.railway.app/), I built a training pipeline for BitNet LoRA adapters. It turns verified tool calls into examples for supervised fine-tuning (SFT) and human SQL corrections into preference pairs for direct preference optimization (DPO). The trainer skips conflicting preferences and checks candidate adapters against the base model for task performance and safety.
 
-[Live demo](https://studio-production-ac35.up.railway.app) · `Python` `FastAPI` `LangGraph` `React` `D3` `DuckDB` `Postgres` `Kubernetes`
+### When the wrong SQL gets the right answer
 
-## Selected projects
+This experiment compares 13 SQL queries across 729 synthetic databases. On the first database, four incorrect queries returned the right answer, producing **28 invalid preference pairs out of 42**. Swapping the buyers on two orders exposed all four errors.
 
-<table>
-<tr>
-<td width="50%" valign="top">
+[Experiment notes](https://github.com/rohitkarumanchi745/rohitkarumanchi745/tree/main/notes/sql-rewards) · [Reproduce in Python](https://github.com/rohitkarumanchi745/rohitkarumanchi745/blob/main/notes/sql-rewards/check.py)
 
-**[Nava backend](https://github.com/rohitkarumanchi745/nava-dating-backend-main)**<br>
-A dating-app backend in Rust. One Axum binary serves REST, GraphQL and WebSocket, an in-process RL model ranks matches, and photo checks run on ONNX.<br>
-`Rust` `Axum` `GraphQL` `ONNX`
+### Evaluating factuality with PyRIT
 
-</td>
-<td width="50%" valign="top">
+My [PyRIT harness](https://github.com/rohitkarumanchi745/pyrit-redteam-harness) scores factuality separately from safety and distinguishes abstentions from hallucinations. In [one example](https://github.com/rohitkarumanchi745/pyrit-redteam-harness/blob/main/hallucination_report.csv), the judge flagged a hallucination even though the response starts by disputing the existence of a supposed cold fusion study.
 
-**[Nava for iOS](https://github.com/rohitkarumanchi745/navaswift-ui-iOS-)**<br>
-The SwiftUI client: swipe discovery, video reels and real-time chat, with on-device federated learning that shares weight updates, never raw data.<br>
-`Swift` `SwiftUI` `Federated learning`
+[Scorer](https://github.com/rohitkarumanchi745/pyrit-redteam-harness/blob/main/hallucination_check.py) · [Safety evaluation](https://github.com/rohitkarumanchi745/pyrit-redteam-harness/blob/main/score_report.py)
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+## Background
 
-**[PyRIT red-team harness](https://github.com/rohitkarumanchi745/pyrit-redteam-harness)**<br>
-Red-teaming for LLMs on Microsoft's PyRIT: attack orchestration and scoring.<br>
-`Python` `PyRIT`
-
-</td>
-<td width="50%" valign="top">
-
-**[Portfolio site](https://github.com/rohitkarumanchi745/rohit-portfolio)**<br>
-[rohitkarumanchi.com](https://rohitkarumanchi.com), a 3D portfolio with an AI assistant, built with Next.js and Three.js.<br>
-`TypeScript` `Next.js` `Three.js`
-
-</td>
-</tr>
-</table>
-
-## Tech
-
-- **Data:** Kafka · Spark · Databricks · Airflow · Snowflake · dbt · DuckDB
-- **Backend:** Python · Rust · Java · TypeScript · FastAPI · Spring Boot · GraphQL
-- **AI:** LangGraph · LangChain · MCP · PyTorch · RAG · BitNet
-- **Cloud:** AWS · Azure · Kubernetes · Docker · Terraform
-
-## Currently exploring
-
-- 1–2-bit LLMs (BitNet-style) small enough for fully offline, on-device inference.
-- Federated and reinforcement learning that improves on the device without centralizing data.
-
-<p align="center"><sub><i>grown slowly · shipped ripe</i></sub></p>
+I’m a software engineer at **Neiman Marcus Group**, where I lead 18 engineers across two teams working on distributed data systems. I hold a master’s in software engineering from the University of Texas at Dallas.
