@@ -4,6 +4,12 @@ I work on **LLM post-training for tool use**. My focus is reward design, prefere
 
 [Website](https://rohitkarumanchi.com) · [Email](mailto:rkkarumanchi98@gmail.com)
 
+## Current research
+
+*Borrowed Watch — Learning When to Correct and When to Preserve Information Through Preference Optimization*
+
+Investigating whether preference optimization can teach language models to correct inaccurate records while preserving valid information through supervised fine-tuning, DPO and counterfactual evaluation.
+
 ## Selected work
 
 ### Fine-tuning BitNet for text-to-SQL
