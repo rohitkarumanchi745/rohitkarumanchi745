@@ -27,7 +27,3 @@ This experiment compares 13 SQL queries across 729 synthetic databases. On the f
 My [PyRIT harness](https://github.com/rohitkarumanchi745/pyrit-redteam-harness) scores factuality separately from safety and distinguishes abstentions from hallucinations. In [one example](https://github.com/rohitkarumanchi745/pyrit-redteam-harness/blob/main/hallucination_report.csv), the judge flagged a hallucination even though the response starts by disputing the existence of a supposed cold fusion study.
 
 [Scorer](https://github.com/rohitkarumanchi745/pyrit-redteam-harness/blob/main/hallucination_check.py) · [Safety evaluation](https://github.com/rohitkarumanchi745/pyrit-redteam-harness/blob/main/score_report.py)
-
-## Background
-
-I’m a software engineer at **Neiman Marcus Group**, where I lead 18 engineers across two teams working on distributed data systems. I hold a master’s in software engineering from the University of Texas at Dallas.
