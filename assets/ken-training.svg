@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="900" height="758" viewBox="0 0 900 758" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica Neue, Arial, sans-serif" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="title description">
+<title id="title">Pipeline recovery and Post-training in Ken</title>
+<desc id="description">A failed run goes to Agent Lightning for diagnosis. Ken validates proposed changes. In this example the repair succeeds and receives a reward of 1.00. Ken’s own trainer uses verified tool calls for supervised fine-tuning and human SQL corrections for DPO. It checks candidate LoRA adapters against the base model before release.</desc>
+<style>@media (prefers-reduced-motion:no-preference){.flow{animation:send 2.4s linear infinite}}@keyframes send{to{stroke-dashoffset:-34}}</style>
+<defs>
+<linearGradient id="wash" x2="1" y2="0.35"><stop stop-color="#f6faff"/><stop offset="1" stop-color="#fdfcfa"/></linearGradient>
+<pattern id="dots" width="17" height="17" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r=".92" fill="#c9d9ee"/></pattern>
+<g id="kl-base" stroke="#778ba3" stroke-width=".85">
+        <path d="M13 113 85 80 184 106 184 112 111 147 13 119Z" fill="#e4ecf5"></path>
+        <path d="M111 141V147L184 112V106Z" fill="#bdcee1"></path>
+        <path d="M13 113 85 80 184 106 111 141Z" fill="#ffffff"></path>
+        <path d="M24 115 107 136 M128 129 172 108" fill="none" stroke="#bdcee1"></path>
+      </g>
+<g id="kl-disk" stroke="#145db4" stroke-width="1">
+        <path d="M0 0V15C0 29 54 29 54 15V0Z" fill="#e1f0ff"></path>
+        <path d="M40 9V23Q54 20 54 15V0Z" fill="#b4d7ff" stroke="none"></path>
+        <ellipse cx="27" cy="0" rx="27" ry="10" fill="#ffffff"></ellipse>
+        <ellipse cx="27" cy="0" rx="20" ry="6" fill="#e1f0ff" stroke="#b4d7ff"></ellipse>
+        <circle cx="9" cy="14" r="1.8" fill="#145db4" stroke="none"></circle>
+        <path d="M15 16l6 1" stroke-width="1.5"></path>
+      </g>
+<g id="kl-sql">
+        <use xlink:href="#kl-base"></use>
+        <g transform="matrix(1 .25 0 1 34 15)" stroke-width="1">
+          <path d="M0 0 5-3 121-3 121 77 116 81H0Z" fill="#b4d7ff" stroke="#145db4"></path>
+          <rect width="116" height="81" rx="4" fill="#ffffff" stroke="#145db4"></rect>
+          <path d="M1 14H115" stroke="#145db4"></path>
+          <path d="M4 1H112Q115 1 115 4V13H1V4Q1 1 4 1Z" fill="#e1f0ff"></path>
+          <g fill="#145db4"><circle cx="8" cy="7" r="1.65"></circle><circle cx="14" cy="7" r="1.65"></circle><circle cx="20" cy="7" r="1.65"></circle></g>
+          <path d="M9 28 15 33 9 38 M19 38H28" fill="none" stroke="#145db4" stroke-width="2.3"></path>
+          <path d="M37 28H59 M37 38H51 M37 48H55" stroke="#3283ef" stroke-width="3"></path>
+          <path d="M65 28H95 M56 38H82 M62 48H88" stroke="#778ba3" stroke-width="2.6"></path>
+          <g><rect x="33" y="54" width="69" height="12" rx="3" fill="#fff0d8"></rect><path d="M37 60H58 M64 60H81 M87 60H94" stroke="#a65000" stroke-width="2.5"></path></g>
+          <path d="M9 72H20 M25 72H44" stroke="#bdcee1" stroke-width="2.25"></path>
+        </g>
+        <use xlink:href="#kl-disk" x="119" y="99"></use><use xlink:href="#kl-disk" x="119" y="84"></use><use xlink:href="#kl-disk" x="119" y="69"></use>
+      </g>
+<g id="kl-page" stroke="#778ba3" stroke-width=".9">
+        <path d="M0 0H97L114 17V123H0Z" fill="#ffffff"></path>
+        <path d="M97 0V17H114" fill="#e4ecf5"></path>
+        <path d="M0 123 3 127H117L114 123Z M114 17 117 21V127L114 123Z" fill="#e4ecf5"></path>
+      </g>
+<g id="kl-server">
+        <path d="M23 69V89L113 114 176 83V63Z" fill="#fff0d8" stroke="#a65000"></path>
+        <path d="M113 93 176 63V83L113 114Z" fill="#ffd399" stroke="#a65000"></path>
+        <path d="M23 69 86 39 176 63 113 94Z" fill="#ffffff" stroke="#a65000"></path>
+        <path d="M34 81 38 82 M44 84 48 85" fill="none" stroke="#a65000" stroke-width="3"></path>
+        <path d="M69 91 102 100 M69 87 102 96" fill="none" stroke="#a65000" stroke-width="1.1"></path>
+        <path d="M129 92V99 M134 89.5V96.5 M139 87V94 M144 84.5V91.5 M149 82V89 M154 79.5V86.5 M159 77V84" stroke="#a65000" stroke-width="1.25"></path>
+      </g>
+<g id="kl-lightning">
+        <use xlink:href="#kl-base"></use>
+        <use xlink:href="#kl-server" y="20"></use><use xlink:href="#kl-server" y="-4"></use><use xlink:href="#kl-server" y="-28"></use>
+        <path d="M38 41 86 18 161 37 113 59Z" fill="#fff0d8"></path>
+        <path d="M103 23 66 39 96 41 78 55 137 33 106 33 124 24Z" fill="#ff9d2d" stroke="#a65000" stroke-width="1"></path>
+        <path d="M103 23 66 39 96 41" stroke="#a65000" stroke-width="1.1" fill="none"></path>
+      </g>
+<g id="kl-pipeline">
+        <use xlink:href="#kl-base"></use>
+        <g transform="matrix(1 .23 0 1 29 21)">
+          <path d="M0 0 8-4 139-4 139 78 131 82H0Z" fill="#b4d7ff" stroke="#145db4"></path>
+          <rect width="131" height="82" rx="4" fill="#ffffff" stroke="#145db4"></rect>
+          <path d="M18 44H36Q43 44 43 37V27Q43 21 51 21H85Q92 21 92 29V37Q92 44 102 44H117M35 44Q43 44 43 51V61Q43 67 51 67H85Q92 67 92 60V52Q92 44 99 44" fill="none" stroke="#145db4" stroke-width="1.5"></path>
+          <g fill="#e1f0ff" stroke="#145db4"><rect x="8" y="34" width="20" height="20" rx="4"></rect><rect x="56" y="11" width="20" height="20" rx="4"></rect><rect x="105" y="34" width="20" height="20" rx="4"></rect></g>
+          <path d="M14 44 17 47 22 40 M62 21 65 24 70 17" fill="none" stroke="#145db4" stroke-width="1.8"></path>
+          <circle cx="66" cy="67" r="11" fill="#ffffff" stroke="#bc3846" stroke-width="1.6"></circle>
+          <path d="M62 63 70 71 M62 71 70 63" stroke="#bc3846" stroke-width="2"></path>
+          <path d="M113 41V47 M117 41V47" stroke="#778ba3" stroke-width="1.8"></path>
+        </g>
+      </g>
+<g id="kl-chip">
+        <use xlink:href="#kl-base"></use>
+        <g transform="matrix(.96 .25 -.61 .65 77 21)">
+          <path d="M0 0H119V121H0Z" fill="#e4ecf5" stroke="#145db4" transform="translate(4 7)"></path>
+          <path d="M0 0H119V121H0Z" fill="#e1f0ff" stroke="#145db4"></path>
+          <path d="M12 18H107 M12 104H107" stroke="#3283ef" stroke-linecap="butt" stroke-dasharray="2.6 6" stroke-width="14"></path>
+          <path d="M17 27V97 M102 27V97" stroke="#3283ef" stroke-linecap="butt" stroke-dasharray="2.6 6" stroke-width="14"></path>
+          <rect x="22" y="22" width="75" height="77" rx="7" fill="#ffffff" stroke="#145db4"></rect>
+          <g fill="none" stroke="#145db4" stroke-width="1.1">
+            <path d="M37 44 59 35 81 44 59 60 37 44V76L59 60 81 76V44M37 76 59 86 81 76M59 35V86"></path>
+          </g>
+          <g fill="#3283ef" stroke="#145db4"><circle cx="37" cy="44" r="4"></circle><circle cx="37" cy="76" r="4"></circle><circle cx="59" cy="35" r="4"></circle><circle cx="59" cy="86" r="4"></circle><circle cx="81" cy="44" r="4"></circle><circle cx="81" cy="76" r="4"></circle></g>
+          <circle cx="59" cy="60" r="7" fill="#ff9d2d" stroke="#a65000"></circle>
+        </g>
+      </g>
+<g id="kl-seal"><circle r="27" cy="3" fill="#e4ecf5" stroke="#778ba3"/><circle r="27" fill="#ffffff" stroke="#0a7e64" stroke-width="1.6"/><circle r="22" fill="#dcf7ee"/><path d="M-11 0 -3 8 12-9" fill="none" stroke="#0a7e64" stroke-width="4"/></g>
+<g id="kl-accept">
+        <g transform="matrix(.98 .25 -.5 .72 74 27)"><use xlink:href="#kl-page"></use></g>
+        <g transform="matrix(.98 .25 -.5 .72 74 18)"><use xlink:href="#kl-page"></use></g>
+        <g transform="matrix(.98 .25 -.5 .72 74 9)">
+          <use xlink:href="#kl-page"></use>
+          <rect x="12" y="13" width="30" height="7" rx="2" fill="#3283ef"></rect>
+          <path d="M49 16H81M12 30H98" stroke="#bdcee1" stroke-width="2.1"></path>
+          <path d="M18 44V100" stroke="#145db4" fill="none" stroke-width="1.4"></path>
+          <g fill="#ffffff" stroke="#145db4" stroke-width="1.6"><circle cx="18" cy="45" r="4.5"></circle><circle cx="18" cy="73" r="4.5"></circle><circle cx="18" cy="101" r="4.5"></circle></g>
+          <g stroke="#778ba3" stroke-width="3"><path d="M31 43H75M31 71H60M31 99H72"></path></g>
+          <path d="M31 51H95M31 79H87M31 107H65" stroke="#bdcee1" stroke-width="2.5"></path>
+          <circle cx="18" cy="101" r="3.1" fill="#3283ef"></circle>
+        </g>
+        <use xlink:href="#kl-seal" x="148" y="106"></use>
+      </g>
+</defs>
+<g transform="translate(0 0) scale(1)"><rect x="1" y="1" width="898" height="369" rx="21" fill="url(#wash)" stroke="#d3e1f0" stroke-width="1.4"/><rect x="11" y="75" width="878" height="172" fill="url(#dots)"/><g transform="translate(47 39) scale(1)"><circle r="22" fill="#e1f0ff"/><g fill="none" stroke="#145db4" stroke-width="2.2"><rect x="-14" y="-4" width="8" height="8" rx="1.5"/><rect x="6" y="-13" width="8" height="8" rx="1.5"/><rect x="6" y="5" width="8" height="8" rx="1.5"/><path d="M-6 0H0V-9H6M0 0V9H6"/></g></g><text x="84" y="48" font-size="26" font-weight="600" text-anchor="start" fill="#142a45" >How Ken handles a failed Airflow task</text><path d="M30 77H870" stroke="#d3e1f0" stroke-width="1.4"/><g transform="translate(47.54 82.31) scale(1.035)"><use xlink:href="#kl-pipeline"/></g><text x="150" y="267" font-size="21" font-weight="600" text-anchor="middle" fill="#142a45" >Airflow</text><text x="150" y="305" font-size="29" font-weight="700" text-anchor="middle" fill="#bc3846" letter-spacing="-.5">Task failed</text><text x="150" y="335" font-size="19" font-weight="400" text-anchor="middle" fill="#455d76" >Plan and error log</text><g transform="translate(300 162) scale(1)"><g fill="none" stroke="#145db4"><path d="M-45 0H45" stroke-width="1.55" opacity=".65"/><path d="M-45 0H45" class="flow" stroke-dasharray="2 15" stroke-width="3"/><path d="M37-6 45 0 37 6" stroke-width="2"/></g><text x="0" y="-13" font-size="17" font-weight="500" text-anchor="middle" fill="#455d76" >Diagnose</text></g><g transform="translate(347.54 82.31) scale(1.035)"><use xlink:href="#kl-lightning"/></g><text x="450" y="267" font-size="21" font-weight="600" text-anchor="middle" fill="#142a45" >Agent Lightning</text><text x="450" y="305" font-size="29" font-weight="700" text-anchor="middle" fill="#a65000" letter-spacing="-.5">Proposed fix</text><text x="450" y="335" font-size="19" font-weight="400" text-anchor="middle" fill="#455d76" >Revised SQL</text><g transform="translate(600 162) scale(1)"><g fill="none" stroke="#a65000"><path d="M-45 0H45" stroke-width="1.55" opacity=".65"/><path d="M-45 0H45" class="flow" stroke-dasharray="2 15" stroke-width="3"/><path d="M37-6 45 0 37 6" stroke-width="2"/></g><text x="0" y="-13" font-size="17" font-weight="500" text-anchor="middle" fill="#455d76" >Validate</text></g><g transform="translate(647.53 82.31) scale(1.035)"><use xlink:href="#kl-accept"/></g><text x="750" y="267" font-size="21" font-weight="600" text-anchor="middle" fill="#142a45" >Ken reruns the task</text><text x="750" y="305" font-size="29" font-weight="700" text-anchor="middle" fill="#0a7e64" letter-spacing="-.5">Reward 1.00</text><text x="750" y="335" font-size="19" font-weight="400" text-anchor="middle" fill="#455d76" >Repair succeeded</text></g>
+<g transform="translate(0 387) scale(1)"><rect x="1" y="1" width="898" height="369" rx="21" fill="url(#wash)" stroke="#d3e1f0" stroke-width="1.4"/><rect x="11" y="75" width="878" height="172" fill="url(#dots)"/><g transform="translate(47 39) scale(1)"><circle r="22" fill="#e1f0ff"/><g fill="none" stroke="#145db4" stroke-width="2.2"><rect x="-10" y="-10" width="20" height="20" rx="3"/><rect x="-4" y="-4" width="8" height="8" rx="1"/><path d="M-5-14V-10M5-14V-10M-5 10V14M5 10V14M-14-5H-10M10-5H14M-14 5H-10M10 5H14"/></g></g><text x="84" y="48" font-size="26" font-weight="600" text-anchor="start" fill="#142a45" >How Ken trains BitNet separately</text><path d="M30 77H870" stroke="#d3e1f0" stroke-width="1.4"/><g transform="translate(47.54 82.31) scale(1.035)"><use xlink:href="#kl-sql"/></g><text x="150" y="267" font-size="21" font-weight="600" text-anchor="middle" fill="#142a45" >Ken traces</text><text x="150" y="305" font-size="29" font-weight="700" text-anchor="middle" fill="#142a45" letter-spacing="-.5">SQL actions</text><text x="150" y="335" font-size="19" font-weight="400" text-anchor="middle" fill="#455d76" >Verified runs and edits</text><g transform="translate(300 162) scale(1)"><g fill="none" stroke="#145db4"><path d="M-45 0H45" stroke-width="1.55" opacity=".65"/><path d="M-45 0H45" class="flow" stroke-dasharray="2 15" stroke-width="3"/><path d="M37-6 45 0 37 6" stroke-width="2"/></g><text x="0" y="-13" font-size="17" font-weight="500" text-anchor="middle" fill="#455d76" >Label</text></g><g transform="translate(347.54 82.31) scale(1.035)"><use xlink:href="#kl-accept"/></g><text x="450" y="267" font-size="21" font-weight="600" text-anchor="middle" fill="#142a45" >Training examples</text><text x="450" y="305" font-size="29" font-weight="700" text-anchor="middle" fill="#145db4" letter-spacing="-.5">SFT or DPO</text><text x="450" y="335" font-size="19" font-weight="400" text-anchor="middle" fill="#455d76" >Tool calls or pairs</text><g transform="translate(600 162) scale(1)"><g fill="none" stroke="#145db4"><path d="M-45 0H45" stroke-width="1.55" opacity=".65"/><path d="M-45 0H45" class="flow" stroke-dasharray="2 15" stroke-width="3"/><path d="M37-6 45 0 37 6" stroke-width="2"/></g><text x="0" y="-13" font-size="17" font-weight="500" text-anchor="middle" fill="#455d76" >Train</text></g><g transform="translate(647.53 82.31) scale(1.035)"><use xlink:href="#kl-chip"/></g><text x="750" y="267" font-size="21" font-weight="600" text-anchor="middle" fill="#142a45" >BitNet LoRA</text><text x="750" y="305" font-size="29" font-weight="700" text-anchor="middle" fill="#142a45" letter-spacing="-.5">Adapter tests</text><text x="750" y="335" font-size="19" font-weight="400" text-anchor="middle" fill="#455d76" >Task accuracy and safety</text></g>
+</svg>

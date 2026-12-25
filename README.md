@@ -12,11 +12,30 @@ Investigating whether preference optimization can teach language models to corre
 
 ## Selected work
 
-### Fine-tuning BitNet for text-to-SQL
+### [Ken](https://studio-production-ac35.up.railway.app/) · Post-training for SQL agents
 
-For [Ken](https://studio-production-ac35.up.railway.app/), I built a training pipeline for BitNet LoRA adapters. It turns verified tool calls into examples for supervised fine-tuning (SFT) and human SQL corrections into preference pairs for direct preference optimization (DPO). The trainer skips conflicting preferences and checks candidate adapters against the base model for task performance and safety.
+I integrated [Microsoft Agent Lightning](https://github.com/microsoft/agent-lightning) so Ken can update a rollout’s reward when a verified query or user feedback changes the verdict.
 
-I integrated [Microsoft Agent Lightning](https://github.com/microsoft/agent-lightning) so Ken can export agent rollouts for training and evaluation. When a user rates an answer later, Ken updates the reward on the original rollout.
+<picture>
+  <source media="(max-width: 620px) and (prefers-color-scheme: dark)" srcset="assets/ken-rewards-mobile-dark.svg" />
+  <source media="(max-width: 620px)" srcset="assets/ken-rewards-mobile.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/ken-rewards-dark.svg" />
+  <img width="100%" src="assets/ken-rewards.svg" alt="Example from Ken’s tests. The agent counted all 2,785 orders and missed the six-unit filter. A verified query returned 243. Ken revised the reward from 0.75 to 0.00 on the same Agent Lightning rollout." />
+</picture>
+
+<details>
+<summary>Pipeline recovery and BitNet fine-tuning (SFT and DPO)</summary>
+
+<picture>
+  <source media="(max-width: 620px) and (prefers-color-scheme: dark)" srcset="assets/ken-training-mobile-dark.svg" />
+  <source media="(max-width: 620px)" srcset="assets/ken-training-mobile.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/ken-training-dark.svg" />
+  <img width="100%" src="assets/ken-training.svg" alt="For a failed Airflow task, Agent Lightning proposes a repair. Ken checks the fix and rewards the actual outcome. A separate BitNet trainer uses verified SQL for SFT and corrections for DPO, then tests candidate adapters for accuracy and safety." />
+</picture>
+
+I built Ken’s BitNet LoRA trainer to learn from verified tool calls through **supervised fine-tuning (SFT)** and from human SQL corrections through **direct preference optimization (DPO)**.
+
+</details>
 
 ### When the wrong SQL gets the right answer
 
