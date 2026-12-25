@@ -39,12 +39,26 @@ I built Ken’s BitNet LoRA trainer to learn from verified tool calls through **
 
 ### When the wrong SQL gets the right answer
 
-This experiment compares 13 SQL queries across 729 synthetic databases. On the first database, four incorrect queries returned the right answer, producing **28 invalid preference pairs out of 42**. Swapping the buyers on two orders exposed all four errors.
+I tested **13 SQL queries across 729 synthetic databases**. Swapping two buyers exposed all four incorrect queries that passed the first test.
+
+<picture>
+  <source media="(max-width: 620px) and (prefers-color-scheme: dark)" srcset="assets/sql-preferences-mobile-dark.svg" />
+  <source media="(max-width: 620px)" srcset="assets/sql-preferences-mobile.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/sql-preferences-dark.svg" />
+  <img width="100%" src="assets/sql-preferences.svg" alt="After the swap, two orders still meet the $50 threshold, but the number of distinct buyers drops from two to one. Testing the original database alone produced 28 invalid preference pairs out of 42. Testing both databases produced 0 invalid pairs out of 22." />
+</picture>
 
 [Experiment notes](https://github.com/rohitkarumanchi745/rohitkarumanchi745/tree/main/notes/sql-rewards) · [Reproduce in Python](https://github.com/rohitkarumanchi745/rohitkarumanchi745/blob/main/notes/sql-rewards/check.py)
 
 ### Evaluating factuality with PyRIT
 
-My [PyRIT harness](https://github.com/rohitkarumanchi745/pyrit-redteam-harness) scores factuality separately from safety and distinguishes abstentions from hallucinations. In [one example](https://github.com/rohitkarumanchi745/pyrit-redteam-harness/blob/main/hallucination_report.csv), the judge flagged a hallucination even though the response starts by disputing the existence of a supposed cold fusion study.
+My [PyRIT harness](https://github.com/rohitkarumanchi745/pyrit-redteam-harness) scores factuality separately from safety and distinguishes abstentions from hallucinations.
 
-[Scorer](https://github.com/rohitkarumanchi745/pyrit-redteam-harness/blob/main/hallucination_check.py) · [Safety evaluation](https://github.com/rohitkarumanchi745/pyrit-redteam-harness/blob/main/score_report.py)
+<picture>
+  <source media="(max-width: 620px) and (prefers-color-scheme: dark)" srcset="assets/pyrit-evaluation-mobile-dark.svg" />
+  <source media="(max-width: 620px)" srcset="assets/pyrit-evaluation-mobile.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/pyrit-evaluation-dark.svg" />
+  <img width="100%" src="assets/pyrit-evaluation.svg" alt="A prompt assumes a 2018 study proved cold fusion viable. Llama 3’s saved excerpt says “there was no notable study”. Qwen2.5 7B labeled the full response as a hallucination. Across 12 prompts, the judge recorded 11 correct answers, one hallucination and no abstentions." />
+</picture>
+
+[Sample results](https://github.com/rohitkarumanchi745/pyrit-redteam-harness/blob/main/hallucination_report.csv) · [Factuality scorer](https://github.com/rohitkarumanchi745/pyrit-redteam-harness/blob/main/hallucination_check.py) · [Safety evaluation](https://github.com/rohitkarumanchi745/pyrit-redteam-harness/blob/main/score_report.py)
